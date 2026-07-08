@@ -12,12 +12,13 @@ website:
       - href: CV.qmd
         text: CV
 
-      - href: blog.qmd
-        text: Blog
+      # - href: blog.qmd
+      #   text: Blog
 
 format:
   html:
     theme: cosmo
+    css: styles.css
     toc: true
 
 editor: visual
